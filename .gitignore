@@ -1,0 +1,27 @@
+# Environment
+.env
+
+# WordPress core (only theme and plugin are tracked)
+wp-content/uploads/
+wp-content/upgrade/
+wp-content/cache/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Docker volumes
+db_data/
+wp_data/
+
+# Node
+node_modules/
+
+# Logs
+*.log
